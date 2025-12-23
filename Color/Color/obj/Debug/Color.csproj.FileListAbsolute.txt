@@ -1,0 +1,10 @@
+D:\ПМ2025\Аликов Константин\Color\Color\bin\Debug\Color.exe.config
+D:\ПМ2025\Аликов Константин\Color\Color\bin\Debug\Color.exe
+D:\ПМ2025\Аликов Константин\Color\Color\bin\Debug\Color.pdb
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.csproj.AssemblyReference.cache
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.FormColor.resources
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.Properties.Resources.resources
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.csproj.GenerateResource.cache
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.csproj.CoreCompileInputs.cache
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.exe
+D:\ПМ2025\Аликов Константин\Color\Color\obj\Debug\Color.pdb
